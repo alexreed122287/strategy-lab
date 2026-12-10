@@ -621,8 +621,28 @@
    "side": "X",
    "date": "2026-11-11",
    "captured": "2026-11-11 21:53 ET"
+  },
+  "NTAP|2026-12-10|E": {
+   "strike": 160.0,
+   "bid": 25.3,
+   "ask": 28.0,
+   "mid": 26.65,
+   "spread_pct": 10.13,
+   "delta": 0.774,
+   "iv": 0.5829,
+   "oi": 199,
+   "volume": 0,
+   "extrinsic_pct": 17.2,
+   "expiry": "2027-01-15",
+   "spot": 182.055,
+   "dte": 36,
+   "ticker": "NTAP",
+   "side": "E",
+   "date": "2026-12-10",
+   "captured": "2026-12-10 09:48 ET",
+   "late_min": 3
   }
  },
- "count": 31,
- "updated": "2026-11-12 02:53 UTC"
+ "count": 32,
+ "updated": "2026-12-10 14:48 UTC"
 }
