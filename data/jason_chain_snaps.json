@@ -681,8 +681,28 @@
    "date": "2026-12-14",
    "captured": "2026-12-14 09:49 ET",
    "late_min": 4
+  },
+  "CNC|2026-12-15|E": {
+   "strike": 52.5,
+   "bid": 7.75,
+   "ask": 9.45,
+   "mid": 8.6,
+   "spread_pct": 19.77,
+   "delta": 0.872,
+   "iv": 0.5411,
+   "oi": 2727,
+   "volume": 0,
+   "extrinsic_pct": 16.2,
+   "expiry": "2027-01-15",
+   "spot": 59.71,
+   "dte": 31,
+   "ticker": "CNC",
+   "side": "E",
+   "date": "2026-12-15",
+   "captured": "2026-12-15 09:48 ET",
+   "late_min": 3
   }
  },
- "count": 34,
- "updated": "2026-12-14 14:49 UTC"
+ "count": 35,
+ "updated": "2026-12-15 14:48 UTC"
 }
