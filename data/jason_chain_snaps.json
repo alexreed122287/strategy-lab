@@ -721,8 +721,28 @@
    "date": "2026-12-16",
    "captured": "2026-12-16 09:47 ET",
    "late_min": 2
+  },
+  "NUE|2026-12-17|E": {
+   "strike": 210.0,
+   "bid": 42.1,
+   "ask": 46.6,
+   "mid": 44.35,
+   "spread_pct": 10.15,
+   "delta": null,
+   "iv": null,
+   "oi": 0,
+   "volume": 0,
+   "extrinsic_pct": 12.5,
+   "expiry": "2027-02-19",
+   "spot": 248.825,
+   "dte": 64,
+   "ticker": "NUE",
+   "side": "E",
+   "date": "2026-12-17",
+   "captured": "2026-12-17 09:47 ET",
+   "late_min": 2
   }
  },
- "count": 36,
- "updated": "2026-12-16 14:47 UTC"
+ "count": 37,
+ "updated": "2026-12-17 14:47 UTC"
 }
