@@ -633,7 +633,16 @@ per-name figures above are idealised fills that read better than reality.</p>
             "\n".join(T), html)
 
 
+# KILL SWITCH (12/18/2026): Alex asked to end ALL Strategy Lab emails.
+# Every mailer (notify_buys/daily/robert/jason) sends through these three
+# functions, so this one flag silences email, ntfy push and SMS everywhere -
+# cloud workflow and the Mac build alike. Set to False to resume.
+NOTIFICATIONS_DISABLED = True
+
+
 def send_email(cfg, subject, body, html=None):
+    if NOTIFICATIONS_DISABLED:
+        return "email: disabled (kill switch in notify_buys.py)"
     to = cfg.get("to") or []
     host = cfg.get("smtp_host")
     if not (to and host):
@@ -668,6 +677,8 @@ def send_email(cfg, subject, body, html=None):
 
 
 def send_push(cfg, subject, body):
+    if NOTIFICATIONS_DISABLED:
+        return "push: disabled (kill switch)"
     topic = cfg.get("ntfy_topic")
     if not topic:
         return "push: skipped (no ntfy_topic in config)"
@@ -681,6 +692,8 @@ def send_push(cfg, subject, body):
 
 
 def send_sms(cfg, subject, body):
+    if NOTIFICATIONS_DISABLED:
+        return "sms: disabled (kill switch)"
     """Text subscribers collected by the page's signup card (sms_to list).
     Needs a Twilio account: set twilio_sid / twilio_token / twilio_from in the
     config (~$0.01 per text). Until those exist, numbers queue and this reports
