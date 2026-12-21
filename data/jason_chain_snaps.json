@@ -861,8 +861,28 @@
    "side": "X",
    "date": "2026-12-18",
    "captured": "2026-12-18 17:44 ET"
+  },
+  "MPC|2026-12-21|E": {
+   "strike": 310.0,
+   "bid": 55.1,
+   "ask": 58.9,
+   "mid": 57.0,
+   "spread_pct": 6.67,
+   "delta": 0.827,
+   "iv": 0.4289,
+   "oi": 0,
+   "volume": 0,
+   "extrinsic_pct": 14.6,
+   "expiry": "2027-02-19",
+   "spot": 358.705,
+   "dte": 60,
+   "ticker": "MPC",
+   "side": "E",
+   "date": "2026-12-21",
+   "captured": "2026-12-21 09:47 ET",
+   "late_min": 2
   }
  },
- "count": 43,
- "updated": "2026-12-18 22:44 UTC"
+ "count": 44,
+ "updated": "2026-12-21 14:47 UTC"
 }
