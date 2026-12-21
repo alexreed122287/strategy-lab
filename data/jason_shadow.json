@@ -33,19 +33,48 @@
     "cost": 12230.4,
     "slot": 12500.0
    }
+  },
+  {
+   "t": "MPC",
+   "signal_date": "2026-12-18",
+   "entry_date": "2026-12-21",
+   "entry_px": 360.3,
+   "opt": {
+    "expiry": "2027-02-19",
+    "strike": 310.0,
+    "dte": 60,
+    "delta": 0.827,
+    "iv": 0.4289,
+    "sigma": 0.4289,
+    "prem_mid": 57.0,
+    "prem_paid": 57.3042,
+    "spread_e": 6.67,
+    "bid_e": 55.1,
+    "ask_e": 58.9,
+    "oi_e": 0,
+    "vol_e": 0,
+    "extrinsic_pct": 14.6,
+    "captured_e": "2026-12-21 09:47 ET",
+    "basis": "CHAIN",
+    "strike_src": "chain",
+    "f": 0.16,
+    "contracts": 2,
+    "cost": 11460.84,
+    "slot": 12500.0
+   }
   }
  ],
  "queued": [
   {
-   "t": "MPC",
-   "signal_date": "2026-12-18",
-   "close": 359.81,
-   "vap50": 393.9004,
-   "atr14": 12.5189,
-   "threshold": 375.122,
-   "rs252": 0.9786,
-   "iv_proxy": 0.3944,
-   "earn_armed": false,
+   "t": "APA",
+   "signal_date": "2026-12-21",
+   "close": 40.82,
+   "vap50": 45.7071,
+   "atr14": 1.6374,
+   "threshold": 43.251,
+   "rs252": 0.6299,
+   "iv_proxy": 0.458,
+   "earn_armed": true,
    "earn_seed": "2026-09-30"
   }
  ],
@@ -1154,7 +1183,8 @@
   "VLO": "2026-11-04",
   "MPC": "2026-12-18",
   "PSX": "2026-11-05",
-  "NTAP": "2026-12-09"
+  "NTAP": "2026-12-09",
+  "APA": "2026-12-21"
  },
- "last_as_of": "2026-12-18"
+ "last_as_of": "2026-12-21"
 }
