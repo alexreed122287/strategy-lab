@@ -881,8 +881,28 @@
    "date": "2026-12-21",
    "captured": "2026-12-21 09:47 ET",
    "late_min": 2
+  },
+  "APA|2026-12-22|E": {
+   "strike": 37.5,
+   "bid": 4.7,
+   "ask": 5.35,
+   "mid": 5.025,
+   "spread_pct": 12.94,
+   "delta": 0.729,
+   "iv": 0.3921,
+   "oi": 0,
+   "volume": 0,
+   "extrinsic_pct": 18.4,
+   "expiry": "2027-02-19",
+   "spot": 41.6,
+   "dte": 59,
+   "ticker": "APA",
+   "side": "E",
+   "date": "2026-12-22",
+   "captured": "2026-12-22 09:47 ET",
+   "late_min": 2
   }
  },
- "count": 44,
- "updated": "2026-12-21 14:47 UTC"
+ "count": 45,
+ "updated": "2026-12-22 14:47 UTC"
 }
