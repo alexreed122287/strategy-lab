@@ -62,22 +62,38 @@
     "cost": 11460.84,
     "slot": 12500.0
    }
-  }
- ],
- "queued": [
+  },
   {
    "t": "APA",
    "signal_date": "2026-12-21",
-   "close": 40.82,
-   "vap50": 45.7071,
-   "atr14": 1.6374,
-   "threshold": 43.251,
-   "rs252": 0.6299,
-   "iv_proxy": 0.458,
-   "earn_armed": true,
-   "earn_seed": "2026-09-30"
+   "entry_date": "2026-12-22",
+   "entry_px": 41.565,
+   "opt": {
+    "expiry": "2027-02-19",
+    "strike": 37.5,
+    "dte": 59,
+    "delta": 0.729,
+    "iv": 0.3921,
+    "sigma": 0.3921,
+    "prem_mid": 5.025,
+    "prem_paid": 5.077,
+    "spread_e": 12.94,
+    "bid_e": 4.7,
+    "ask_e": 5.35,
+    "oi_e": 0,
+    "vol_e": 0,
+    "extrinsic_pct": 18.4,
+    "captured_e": "2026-12-22 09:47 ET",
+    "basis": "CHAIN",
+    "strike_src": "chain",
+    "f": 0.16,
+    "contracts": 24,
+    "cost": 12184.8,
+    "slot": 12500.0
+   }
   }
  ],
+ "queued": [],
  "closed": [
   {
    "t": "STX",
@@ -1186,5 +1202,5 @@
   "NTAP": "2026-12-09",
   "APA": "2026-12-21"
  },
- "last_as_of": "2026-12-21"
+ "last_as_of": "2026-12-22"
 }
