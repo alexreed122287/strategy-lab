@@ -782,8 +782,48 @@
    "date": "2026-11-20",
    "captured": "2026-11-20 13:51 ET",
    "late_min": 246
+  },
+  "ATI|2027-01-01|E": {
+   "strike": 185.0,
+   "bid": 34.6,
+   "ask": 37.9,
+   "mid": 36.25,
+   "spread_pct": 9.1,
+   "delta": 0.802,
+   "iv": 0.5578,
+   "oi": 7,
+   "volume": 0,
+   "extrinsic_pct": 16.8,
+   "expiry": "2027-02-19",
+   "spot": 215.17,
+   "dte": 49,
+   "ticker": "ATI",
+   "side": "E",
+   "date": "2027-01-01",
+   "captured": "2027-01-01 09:47 ET",
+   "late_min": 2
+  },
+  "PWR|2027-01-01|E": {
+   "strike": 580.0,
+   "bid": 94.2,
+   "ask": 101.0,
+   "mid": 97.6,
+   "spread_pct": 6.97,
+   "delta": 0.794,
+   "iv": 0.4924,
+   "oi": 31,
+   "volume": 0,
+   "extrinsic_pct": 18.8,
+   "expiry": "2027-02-19",
+   "spot": 659.3,
+   "dte": 49,
+   "ticker": "PWR",
+   "side": "E",
+   "date": "2027-01-01",
+   "captured": "2027-01-01 09:47 ET",
+   "late_min": 2
   }
  },
- "updated": "2026-11-20 18:51 UTC",
- "count": 39
+ "updated": "2027-01-01 14:47 UTC",
+ "count": 41
 }
